@@ -72,7 +72,7 @@ Copy code
 
 ---
 
-## 🧪 Example: Login Test Flow
+## Login Test Flow
 
 The login test performs the following steps:
 
