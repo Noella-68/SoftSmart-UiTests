@@ -99,23 +99,3 @@ This project was created to demonstrate:
 
 ---
 
-## 👤 Author
-
-SoftSmartTech  
-Automation & Software Development
-
----
-
-# Want extras?
-
-I can also generate:
-
-- A professional **English cover letter summary** for your GitHub  
-- A **Page Object Model (POM)** version of your test architecture  
-- A **GitHub Actions CI pipeline** that runs the Selenium tests automatically  
-- A short explanation you can use in interviews (“How I built this test framework”)
-
-Just tell me:  
-👉 **“Add CI pipeline”**  
-or  
-👉 **“Create POM structure”**
