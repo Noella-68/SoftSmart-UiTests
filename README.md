@@ -21,7 +21,6 @@ This project demonstrates professional automated UI testing practices suitable f
 - Selenium WebDriver
 - xUnit Test Framework
 - Chrome & ChromeDriver
-- (Optional) Page Object Model (POM) Architecture
 
 ---
 
