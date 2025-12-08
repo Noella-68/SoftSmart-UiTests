@@ -13,7 +13,6 @@ The test suite currently validates:
 This project demonstrates professional automated UI testing practices suitable for real-world quality assurance and verification engineering environments.
 
 ---
-
 ## 🔧 Technologies Used
 
 - .NET 8
@@ -21,7 +20,6 @@ This project demonstrates professional automated UI testing practices suitable f
 - Selenium WebDriver
 - xUnit Test Framework
 - Chrome & ChromeDriver
-
 ---
 
 ## 🚀 How to Run the Tests
@@ -30,22 +28,13 @@ This project demonstrates professional automated UI testing practices suitable f
 
 git clone https://github.com/YOUR-USERNAME/SoftSmart-UiTests.git
 
-markdown
-Copy code
-
 2. Restore dependencies:
 
 dotnet restore
 
-markdown
-Copy code
-
 3. Execute tests:
 
 dotnet test
-
-yaml
-Copy code
 
 The tests launch a Chrome instance, interact with the login UI, and validate expected behavior.
 
